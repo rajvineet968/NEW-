@@ -117,7 +117,7 @@ VITE_API_BASE_URL=http://localhost:3001/api
     console.log('1. Start the backend server: npm run dev:server');
     console.log('2. Start the frontend: npm run dev');
     console.log('3. Or run both together: npm run dev:full');
-    console.log('4. Visit http://localhost:5173/test-supabase to test the setup');
+    console.log('4. Visit https://new-noox.onrender.com to test the setup');
     console.log('\n📚 For more information, see MYSQL_SETUP.md');
 
   } catch (error) {
